@@ -3,14 +3,19 @@ package ToWeek6;
 
 
 public class Array {
-    public static void main(String[] a)
+    public static void main(String[] b)
     {
-        int[] reverb = {1,2,3,4,5};
+        int reverb[][] = new int[1][3];
+        reverb[0][0] = 5;
+        reverb[0][1] = 10;
+        reverb[0][2] = 15;
         // Using Enhanced For Loop
-        for (int i = 0; i < reverb.length; i++) 
+        for(int[] n: reverb) 
         {
-            reverb[i] = reverb[i];
-            System.out.println(reverb[i]);
+            for(int m: n)
+            {
+                System.out.println(m);
+            }
         }
         
 }

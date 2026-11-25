@@ -55,8 +55,11 @@ class MotorStats
     // stops motor.
     public boolean stop()
     {   
-        System.out.println(brand + " motor stopped.");
-        isRunning = false;
+        if(isRunning)
+        {
+            System.out.println(brand + " motor stopped.");
+            isRunning = false;
+        }
         return (isRunning);
     }
 }
